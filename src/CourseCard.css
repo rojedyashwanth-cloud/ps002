@@ -1,0 +1,21 @@
+.CourseCard{
+    width: 100%;
+    overflow: hidden;
+    box-shadow: 0 10px 20px lightgrey;
+    border-radius: 10px;
+    height: 350px;
+}
+.CourseCard img {
+    width: 100%;
+    height: 200px;
+}
+.CourseCard h3 {
+    padding: 0 20px;
+    color: rgb(77, 156, 152);
+}
+.CourseCard p {
+    padding: 0 20px;
+    color: rgb(5, 0, 0);
+    display: flex;
+    justify-content: space-between;
+}
